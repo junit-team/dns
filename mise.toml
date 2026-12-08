@@ -1,2 +1,2 @@
 [tools]
-"ubi:dnscontrol/dnscontrol" = "5.11.0"
+"github:dnscontrol/dnscontrol" = "5.11.0"
